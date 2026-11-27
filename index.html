@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AUREL — Fine Dining | MODURO Digital Studio</title>
+<meta name="description" content="AUREL je fiktivni fine dining koncept i dvojezični portfolio sajt studija MODURO Digital Studio.">
+<meta name="theme-color" content="#171a14">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AUREL — Fine Dining | MODURO Digital Studio">
+<meta property="og:description" content="A fictional fine dining concept and bilingual portfolio project by MODURO Digital Studio.">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Pređi na sadržaj</a>
+<header class="header">
+<a class="brand" href="#top" aria-label="AUREL"><img src="assets/mark.svg" alt="" width="29" height="29"> AUREL</a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" data-t="nav">Navigacija</button>
+<nav id="nav" aria-label="Glavna navigacija"><a href="#story" data-t="story">Priča</a><a href="#menu" data-t="menu">Meni</a><a href="#gallery" data-t="gallery">Galerija</a><a href="#events" data-t="events">Događaji</a></nav>
+<div class="actions"><button id="language" type="button" lang="en" aria-label="Switch to English">EN</button><a class="button outline header-book" href="#reserve" data-t="book">Rezervacije</a></div>
+</header>
+<main id="main">
+<section class="hero" id="top">
+<img class="hero-img" src="assets/hero.jpg" alt="" fetchpriority="high">
+<div class="hero-ambient" aria-hidden="true"></div>
+<div class="hero-inner">
+<p class="eyebrow" data-t="heroK">Savremena sezonska kuhinja</p>
+<h1>AUREL<span>Fine Dining</span></h1>
+<p class="hero-copy" data-t="heroCopy">Poznati ukusi u novom obliku. Večera u ritmu sezone.</p>
+<div class="hero-actions"><a href="#menu" class="button gold" data-t="explore">Istražite meni</a><a href="#reserve" class="button outline" data-t="bookDemo">Demo rezervacija</a></div>
+</div>
+<div class="hero-foot"><span data-t="concept">Fiktivni koncept restorana</span><span>MODURO Digital Studio</span><button type="button" id="ambient-motion" class="motion-control" aria-label="Pauziraj animacije pozadine" title="Pauziraj animacije pozadine" hidden><span class="motion-icon" aria-hidden="true"></span></button></div>
+</section>
+<section id="story" class="section wrap split">
+<div class="frame story-frame reveal"><img loading="lazy" src="assets/chef.jpg" alt="Kuvar servira jelo" data-alt="chefAlt"></div>
+<div class="section-copy reveal"><p class="eyebrow" data-t="storyK">Filozofija kuhinje</p><h2 data-t="storyH">Od pijace do tanjira.</h2><p data-t="storyP">AUREL je zamišljen kao mali restoran u kome sezona diktira meni. Celer pečemo do karamelizacije, kiselost gradimo fermentacijom, a miris dima čuvamo za završni zalogaj.</p><p data-t="chefP">Zamišljeni šef kuhinje Luka Vasić gradi meni oko tehnika i ukusa koje poznaje iz detinjstva na Dunavu.</p><a class="text-link" href="#menu" data-t="explore">Istražite meni</a></div>
+</section>
+<section id="menu" class="section menu-section ambient-section"><div class="wrap">
+<div class="section-intro reveal"><p class="eyebrow" data-t="menuK">Za stolom</p><h2 data-t="menuH">Sezonski meni</h2><p data-t="menuP">Primer jelovnika sa cenama u RSD. Otvorite jelo za prikaz alergena.</p></div>
+<div id="filters" class="filters" aria-label="Kategorije menija"></div>
+<div id="dishes" class="dishes"></div>
+<noscript>Za interaktivni meni, promenu jezika i demo rezervaciju omogućite JavaScript. Enable JavaScript for the interactive menu, language switch and reservation demo.</noscript>
+<div class="tasting split reveal"><img class="frame" src="assets/wine.jpg" loading="lazy" alt="Čaša vina uz svetlo sveće" data-alt="wineAlt"><div class="section-copy"><p class="eyebrow" data-t="tastingK">Degustacija i vino</p><h3 data-t="tastingH">Šest sledova</h3><p data-t="tastingP">Od kiselkastog zalogaja cvekle do toplog deserta sa šljivom. Uz degustaciju možete pogledati i predlog uparivanja vina.</p><a class="text-link" href="#menu" id="tasting-link" data-t="tastingLink">Degustacija i vinska karta</a></div></div>
+</div></section>
+<section id="gallery" class="section wrap"><div class="section-intro reveal"><p class="eyebrow" data-t="galleryK">Prostor i tanjir</p><h2 data-t="galleryH">Galerija</h2></div>
+<div class="gallery reveal">
+<button type="button" data-image="interior"><img loading="lazy" src="assets/interior.jpg" alt="Trpezarija u toplom svetlu" data-alt="interiorAlt"><span data-t="interiorLabel">Trpezarija</span></button>
+<button type="button" data-image="starter"><img loading="lazy" src="assets/starter.jpg" alt="Predjelo od cvekle" data-alt="starterAlt"><span data-t="starterLabel">Iz kuhinje</span></button>
+<button type="button" data-image="wine"><img loading="lazy" src="assets/wine.jpg" alt="Čaša vina uz svetlo sveće" data-alt="wineAlt"><span data-t="wineLabel">Vino</span></button>
+</div></section>
+<section id="events" class="section events ambient-section"><div class="wrap split">
+<div class="section-copy reveal"><p class="eyebrow" data-t="eventsK">Privatni događaji</p><h2 data-t="eventsH">Večera za vaš krug.</h2><p data-t="eventsP">Zamišljena privatna sala za 8–16 gostiju, sa sezonskom degustacijom i izborom vina. Za porodične proslave ili večeru sa timom.</p><a href="#contact" class="text-link" data-t="eventLink">Detalji koncepta</a></div>
+<div class="frame reveal"><img loading="lazy" src="assets/events.jpg" alt="Privatna trpezarija sa svećama" data-alt="eventsAlt"></div>
+</div></section>
+<section id="reserve" class="section wrap split booking">
+<div class="section-copy reveal"><p class="eyebrow" data-t="reserveK">Interaktivna demonstracija</p><h2 data-t="reserveH">Rezervišite sto.</h2><p id="demo-note" data-t="demoNote">Ovo je demo. Rezervacija se ne kreira, a podaci se ne šalju niti čuvaju.</p><p data-t="hours">Primer termina: od utorka do subote, 18:00–22:00. Najviše 6 gostiju po stolu.</p></div>
+<form id="booking-form" class="booking-form" aria-describedby="demo-note" novalidate>
+<label for="date" data-t="date">Datum</label><input id="date" type="date" required>
+<label for="time" data-t="time">Vreme</label><select id="time" required></select>
+<label for="party" data-t="party">Broj gostiju</label><select id="party" required></select>
+<button type="submit" disabled class="button gold" data-t="check">Proverite demo rezervaciju</button>
+<p id="booking-status" role="status" aria-atomic="true"></p>
+</form>
+</section>
+</main>
+<footer id="contact"><div class="wrap footer-grid">
+<div><a class="brand" href="#top" aria-label="AUREL"><img src="assets/mark.svg" alt="" width="29" height="29"> AUREL</a><p data-t="footerP">AUREL je fiktivni restoran i portfolio projekat studija MODURO Digital Studio.</p></div>
+<div><h2 data-t="contact">Demo kontakt</h2><p data-t="contactP">Primer adrese za prikaz: rezervacije@aurel.example. Adresa ne prima poruke. Restoran nema fizičku lokaciju.</p></div>
+</div><div class="wrap credit"><span>© MODURO Digital Studio</span><span data-t="photo">Fotografije generisane za ovaj koncept</span></div></footer>
+<dialog id="lightbox" aria-labelledby="photo-caption"><div class="lightbox-shell"><button type="button" class="close" data-t="close" autofocus>Zatvori</button><figure><img alt="" id="large-photo"><figcaption id="photo-caption"></figcaption></figure><div class="lightbox-nav"><button type="button" id="prev" data-t="prev">Prethodna</button><button type="button" id="next" data-t="next">Sledeća</button></div></div></dialog>
+</body>
+</html>
+
+
